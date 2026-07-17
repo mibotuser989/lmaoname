@@ -1,0 +1,296 @@
+{
+  "accuracy": 1.0,
+  "n_train": 3120,
+  "n_test": 780,
+  "n_classes": 39,
+  "classes": [
+    "ARRAY_SYNTAX_ERROR",
+    "ASSIGNMENT_IN_CONDITION",
+    "BACKTICK_INJECTION",
+    "BAD_SHEBANG",
+    "CD_WITHOUT_CHECK",
+    "COMMAND_NOT_FOUND",
+    "CRLF_LINE_ENDINGS",
+    "ECHO_VS_PRINTF_ESCAPE",
+    "EVAL_USER_INPUT",
+    "FLOAT_ARITH_WITH_INT",
+    "FUNCTION_SYNTAX_ERROR",
+    "GREEDY_GLOB_MISMATCH",
+    "HEREDOC_ERROR",
+    "INFINITE_LOOP_RISK",
+    "LET_SYNTAX_ERROR",
+    "LOCAL_MISSING_IN_FUNC",
+    "MISSING_DO",
+    "MISSING_DOLLAR",
+    "MISSING_SEMICOLON",
+    "MISSING_SET_E",
+    "MISSING_THEN",
+    "MKDIR_WITHOUT_P_CHECK",
+    "OFF_BY_ONE_LOOP",
+    "PIPE_MASKS_FAILURE",
+    "REDIRECT_SUPPRESSES_ERR",
+    "RM_RF_VARIABLE_UNSAFE",
+    "SOURCE_VS_EXECUTE",
+    "STRING_VS_NUMERIC_CMP",
+    "TEST_FILE_VS_STRING",
+    "UNBOUND_VARIABLE",
+    "UNCHECKED_EXIT_CODE",
+    "UNQUOTED_COMMAND_SUB",
+    "UNQUOTED_LOOP_VARIABLE",
+    "UNQUOTED_VARIABLE",
+    "UNSAFE_READ_NO_R",
+    "WRONG_ARRAY_INDEX_BASE",
+    "WRONG_COMPARATOR",
+    "WRONG_LOGICAL_OPERATOR",
+    "WRONG_TEST_FOR_EMPTY"
+  ],
+  "classification_report": {
+    "ARRAY_SYNTAX_ERROR": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "ASSIGNMENT_IN_CONDITION": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "BACKTICK_INJECTION": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "BAD_SHEBANG": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "CD_WITHOUT_CHECK": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "COMMAND_NOT_FOUND": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "CRLF_LINE_ENDINGS": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "ECHO_VS_PRINTF_ESCAPE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "EVAL_USER_INPUT": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "FLOAT_ARITH_WITH_INT": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "FUNCTION_SYNTAX_ERROR": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "GREEDY_GLOB_MISMATCH": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "HEREDOC_ERROR": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "INFINITE_LOOP_RISK": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "LET_SYNTAX_ERROR": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "LOCAL_MISSING_IN_FUNC": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "MISSING_DO": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "MISSING_DOLLAR": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "MISSING_SEMICOLON": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "MISSING_SET_E": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "MISSING_THEN": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "MKDIR_WITHOUT_P_CHECK": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "OFF_BY_ONE_LOOP": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "PIPE_MASKS_FAILURE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "REDIRECT_SUPPRESSES_ERR": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "RM_RF_VARIABLE_UNSAFE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "SOURCE_VS_EXECUTE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "STRING_VS_NUMERIC_CMP": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "TEST_FILE_VS_STRING": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "UNBOUND_VARIABLE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "UNCHECKED_EXIT_CODE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "UNQUOTED_COMMAND_SUB": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "UNQUOTED_LOOP_VARIABLE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "UNQUOTED_VARIABLE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "UNSAFE_READ_NO_R": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "WRONG_ARRAY_INDEX_BASE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "WRONG_COMPARATOR": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "WRONG_LOGICAL_OPERATOR": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "WRONG_TEST_FOR_EMPTY": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 780.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 780.0
+    }
+  }
+}
